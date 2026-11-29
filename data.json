@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-11-28T10:49:00+01:00",
+ "as_of": "2026-11-29T10:50:00+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 28.11. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Zwei Reset-Angebote laufen noch: der Full Reset (bis 10.12.) und die Duet-Resets der US-Preview (bis 15.12.). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
+  "text": "Die Tagesprüfung vom 29.11. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Zwei Reset-Angebote laufen noch: der Full Reset (bis 10.12.) und die Duet-Resets der Research-Preview (bis 15.12.). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, neunzehn Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents, Text-Wasserzeichen, Linked Billing, Opus-4.5-Deprecation, Analytics-Fixes, Enterprise Frontier Safeguards), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen kursieren ohne offizielle Bestätigung.",
+  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, zwanzig Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents, Text-Wasserzeichen, Linked Billing, Opus-4.5-Deprecation, Analytics-Fixes, Enterprise Frontier Safeguards), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen kursieren ohne offizielle Bestätigung.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -51,11 +51,11 @@
   {
    "title": "Duet-Resets (Research Preview)",
    "label": "Pro 3x · Max/Ultra 1x",
-   "scope": "Pro · Max · Ultra (USA, Preview)",
+   "scope": "Pro · Max · Ultra (USA, Indien, Indonesien, Brasilien, Japan · Preview)",
    "announced": "2026-11-13",
    "expires": "2026-12-15",
    "deadline": "15. Dezember 2026 · Uhrzeit nicht offiziell angegeben",
-   "text": "Volle Resets (5-Stunden- und Wochenlimit) für Teilnehmende der Claude-Duet-Research-Preview in den USA: Pro drei, Max und Ultra einer. Grund laut Hilfecenter: Duets Hintergrundarbeit verbraucht Plan-Limits schneller. Nur USA, nur Preview, nicht Team/Enterprise. Einlösbar in Settings > Usage.",
+   "text": "Volle Resets (5-Stunden- und Wochenlimit) für Teilnehmende der Claude-Duet-Research-Preview: Pro drei, Max und Ultra einer. Die Preview ist laut Hilfecenter nicht mehr nur in den USA, sondern auch in Indien, Indonesien, Brasilien und Japan verfügbar (Waitlist/Einladung, nicht Team/Enterprise). Grund laut Hilfecenter: Duets Hintergrundarbeit verbraucht Plan-Limits schneller. Einlösbar in Settings > Usage.",
    "sources": [
     "duet"
    ]
@@ -711,6 +711,19 @@
   {
    "date": "2026-11-28",
    "summary": "Tagesprüfung: Kein neuer Reset, kein neues Verbrauchermodell, keine Konditionsänderung. Full Reset (10.12.) und Duet-Resets (15.12.) laufen unverändert; Fristen im Hilfecenter unverändert. News unverändert (letzter Modellstart 9.11.). Plattform-Notes ohne neuen Eintrag seit 23.11. Beide Reset-Archive unverändert (zuletzt 10.11.); limitdigest-Stand 27.11.: nichts geplant. Sekundärberichte (u.a. international) wiederholen die bekannten Fristen 10.12. und 15.12. ohne neue Information.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "summary": "Tagesprüfung: Kein neuer Reset, kein neues Verbrauchermodell. Materielle Änderung bei der Duet-Preview: Das Hilfecenter nennt jetzt neben den USA auch Indien, Indonesien, Brasilien und Japan als Preview-Länder (zuvor nur USA). Reset-Bedingungen unverändert: Pro 3 volle Resets, Max/Ultra 1, Ablauf 15.12.2026. Full Reset (10.12.) unverändert. News unverändert (letzter Modellstart 9.11.). Plattform-Notes ohne neuen Eintrag seit 23.11. Beide Reset-Archive unverändert (zuletzt 10.11.); limitdigest-Stand 28.11.: nichts geplant. Sekundärbericht vom 27.11. zur Duet-Ausweitung als Lead bestätigt durch das Hilfecenter.",
    "checked_sources": [
     "help",
     "promo",
