@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-07T10:49:00+01:00",
+ "as_of": "2026-12-08T10:49:00+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 7.12. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Zwei Reset-Angebote laufen noch: der Full Reset (bis 10.12.) und die Duet-Resets der Research-Preview (bis 15.12.). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
+  "text": "Die Tagesprüfung vom 8.12. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Zwei Reset-Angebote laufen noch: der Full Reset (bis 10.12.) und die Duet-Resets der Research-Preview (bis 15.12.). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, achtundzwanzig Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents inkl. Bedrock-Beta, Terraform-Provider, Inference-Hooks-Dateiprüfung, Text-Wasserzeichen, Linked Billing, Opus-4.5-Deprecation, Analytics-Fixes, Enterprise Frontier Safeguards, Sonnet-4.5-Retirement, Opus-4.8-Fast-Mode-Abschaffung), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen (u.a. Sonnet 5.6 / Opus 5.6) kursieren ohne offizielle Bestätigung.",
+  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, neunundzwanzig Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents inkl. Bedrock-Beta, Terraform-Provider, Inference-Hooks-Dateiprüfung, Text-Wasserzeichen, Linked Billing, Opus-4.5-Deprecation, Analytics-Fixes, Enterprise Frontier Safeguards, Sonnet-4.5-Retirement, Opus-4.8-Fast-Mode-Abschaffung), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen (u.a. Sonnet 5.6 / Opus 5.6) kursieren ohne offizielle Bestätigung.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -828,6 +828,19 @@
   {
    "date": "2026-12-07",
    "summary": "Tagesprüfung: Kein neuer Reset, kein neues Verbrauchermodell, keine Konditionsänderung. Full Reset (läuft 10.12. 23:00 Berlin ab, in drei Tagen) und Duet-Resets (15.12., Preview-Länder USA/IN/ID/BR/JP) unverändert; Fristen im Hilfecenter unverändert. News unverändert (letzter Modellstart 9.11.). Keine neuen Plattform-Einträge seit 4.12. Beide Reset-Archive unverändert (zuletzt 10.11.); limitdigest-Stand 6.12.: nichts geplant. Sekundärberichte ohne neue Information.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "summary": "Tagesprüfung: Kein neuer Reset, kein neues Verbrauchermodell, keine Konditionsänderung. Full Reset (läuft übermorgen, 10.12. 23:00 Berlin, ab) und Duet-Resets (15.12., Preview-Länder USA/IN/ID/BR/JP) unverändert; Fristen im Hilfecenter unverändert. News unverändert (letzter Modellstart 9.11.). Keine neuen Plattform-Einträge seit 4.12. Beide Reset-Archive unverändert (zuletzt 10.11.); limitdigest-Stand 7.12.: nichts geplant. Sekundärberichte ohne neue Information.",
    "checked_sources": [
     "help",
     "promo",
