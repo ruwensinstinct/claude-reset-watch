@@ -110,6 +110,18 @@
  ],
  "events": [
   {
+   "date": "2026-12-10",
+   "title": "Full Reset abgelaufen",
+   "kind": "Ablauf",
+   "scope": "Pro · Max · Ultra · Team",
+   "detail": "Der Full Reset vom 10.11. endete wie angekündigt am 10.12., 14:00 PT (10.12., 23:00 Uhr Berlin). Die Seite markiert das Angebot automatisch als 'FRIST ABGELAUFEN' (am 11.12. verifiziert). Ein Nachfolgeangebot ist nicht angekündigt; Duet-Resets (15.12.) und die Fable-Resets weiterer Tarife (9.3.2027) laufen weiter.",
+   "evidence": "bestätigt",
+   "sources": [
+    "full",
+    "help"
+   ]
+  },
+  {
    "date": "2026-11-17",
    "title": "Fable-Angebot für Pro / Team Standard abgelaufen",
    "kind": "Ablauf",
