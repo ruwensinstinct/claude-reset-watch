@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-11T10:49:00+01:00",
+ "as_of": "2026-12-12T10:49:00+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 11.12. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Der Full Reset ist am 10.12. um 23:00 Berlin abgelaufen; ein Nachfolgeangebot ist nicht angekündigt. Übrig bleiben die Duet-Resets der Research-Preview (bis 15.12.). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
+  "text": "Die Tagesprüfung vom 12.12. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Übrig bleiben die Duet-Resets der Research-Preview (bis 15.12.). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, zweiunddreißig Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents inkl. Bedrock-Beta, Terraform-Provider, Inference-Hooks-Dateiprüfung, Centralized Management, Async-Tools, Admin-API-Erweiterungen, Compliance-Erweiterungen, Text-Wasserzeichen, Opus-4.5-Deprecation, Enterprise Frontier Safeguards, Sonnet-4.5-Retirement, Opus-4.8-Fast-Mode-Abschaffung), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen (u.a. Sonnet 5.6 / Opus 5.6) kursieren ohne offizielle Bestätigung.",
+  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, dreiunddreißig Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents inkl. Bedrock-Beta, Terraform-Provider, Inference-Hooks-Dateiprüfung, Centralized Management, Async-Tools, Admin-API- und Compliance-Erweiterungen, Text-Wasserzeichen, Opus-4.5-Deprecation, Enterprise Frontier Safeguards, Sonnet-4.5-Retirement, Opus-4.8-Fast-Mode-Abschaffung), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen (u.a. Sonnet 5.6 / Opus 5.6) kursieren ohne offizielle Bestätigung.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -892,6 +892,19 @@
   {
    "date": "2026-12-11",
    "summary": "Tagesprüfung: Kein neuer Reset, kein neues Verbrauchermodell, keine Konditionsänderung. Full Reset wie angekündigt am 10.12. 23:00 Berlin abgelaufen, kein Nachfolgeangebot sichtbar. Duet-Resets (15.12.) unverändert; das Hilfecenter hat den Duet-Artikel umgebaut (Duet nun allgemein in 153 Ländern, Team-Aktivierung 17.12.), die Reset-Frist 15.12. bleibt ausdrücklich genannt; die fünf ursprünglichen Preview-Länder werden im Artikel nicht mehr einzeln benannt. Fable-Fristen unverändert. News unverändert (letzter Modellstart 9.11.). Plattform-Notes neu am 10.12.: Admin-API Projekt-Tags, Batch-Tracing - API/Enterprise-Themen ohne Reset-Bezug. Beide Reset-Archive unverändert (zuletzt 10.11.); limitdigest-Stand 10.12.: nichts geplant.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "summary": "Tagesprüfung: Kein neuer Reset, kein neues Verbrauchermodell, keine Konditionsänderung. Duet-Resets (15.12.) und Fable-Fristen unverändert. News unverändert (letzter Modellstart 9.11.). Plattform-Notes neu am 11.12.: Compliance-API kann Projekte der neuen Projekte-Ansicht löschen - API/Enterprise-Thema ohne Reset-Bezug. Beide Reset-Archive unverändert (zuletzt 10.11.); limitdigest-Stand 12.12.: nichts geplant.",
    "checked_sources": [
     "help",
     "promo",
