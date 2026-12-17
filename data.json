@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-16T10:49:00+01:00",
+ "as_of": "2026-12-17T10:49:40+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 16.12. fand keinen konkreten Termin oder belastbaren Vorabhinweis für einen weiteren allgemeinen Reset. Nach dem Ablauf der Duet-Resets (15.12.) bleiben nur noch die Fable-Resets weiterer Tarife (bis 9.3.2027). Angekündigte Verfügbarkeit ist keine Prognose für einen weiteren Reset.",
+  "text": "Die Tagesprüfung vom 17.12. fand keinen belegten Termin für einen weiteren allgemeinen Reset. Von den erfassten Angeboten laufen nur noch die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Die für den 17.12. angekündigte Duet-Aktivierung für Team in unterstützten Ländern ist kein neues Reset-Angebot.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste in den geprüften offiziellen Quellen gefundene Modellstart bleibt Fable 5.2 / Mythos 5.2 vom 9. November 2026, siebenunddreißig Tage zurück. Die Plattform-Einträge seit dem 12.11. sind API- und Enterprise-Themen (Managed Agents inkl. Bedrock-Beta, Terraform-Provider, Inference-Hooks-Dateiprüfung, Centralized Management, Async-Tools, Admin-API- und Compliance-Erweiterungen, Plugins-API GA, API-Tracing-Erweiterungen, Text-Wasserzeichen, Opus-4.5-Deprecation, Enterprise Frontier Safeguards, Sonnet-4.5-Retirement, Opus-4.8-Fast-Mode-Abschaffung), keine Verbrauchermodell-Starts und keine Reset-Anlässe. Gerüchte zu Folgemodellen (u.a. Sonnet 5.6 / Opus 5.6) kursieren ohne offizielle Bestätigung.",
+  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 (9.11.2026, vor 38 Tagen). TestingCatalog berichtet am 16.12., dass einzelne Claude-Code-Nutzer ein mögliches Test-Routing zu einem als „Fable Next“ bezeichneten Modell beobachtet haben. Die Berichte bestätigen weder die Modellidentität noch einen Starttermin oder einen Reset. Die neuen Plattform-Notizen betreffen unter anderem das Rust-SDK, OpenTelemetry und die Anmeldung mit Claude, keinen Modellstart.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -105,6 +105,16 @@
     "full",
     "pulse",
     "digest"
+   ]
+  },
+  {
+   "title": "Mögliches Fable-Next-Test-Routing",
+   "state": "Unbestätigter Nutzerbericht",
+   "text": "Einzelne Tester berichten von möglichem Test-Routing in Claude Code. In den geprüften offiziellen Quellen findet sich keine Bestätigung. Kein Termin und kein Hinweis auf einen Reset.",
+   "sources": [
+    "fablenext",
+    "news",
+    "platform"
    ]
   }
  ],
@@ -498,6 +508,15 @@
    "type": "Sekundärhinweis",
    "checked": "2026-11-15",
    "note": "Berichtet die Einladungswelle vom 13.11. (20:02 UTC, Karan Ahuja) und die frühere Tranche vom 5.11. per Nutzer-Screenshot. Kernfakten der Resets durch das Hilfecenter primär bestätigt. Warnt zudem vor Lookalike-Konten mit gefälschten Reset-Anleitungen; echte Resets erscheinen nur in Settings > Usage."
+  },
+  {
+   "id": "fablenext",
+   "title": "TestingCatalog: Hinweise auf Fable-Next-Tests",
+   "url": "https://www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next/",
+   "publisher": "TestingCatalog",
+   "type": "Sekundärhinweis",
+   "checked": "2026-12-17",
+   "note": "Bericht vom 16.12. über Beobachtungen einzelner Tester in Claude Code. Kein Nachweis der Modellidentität, eines Starts oder eines Resets."
   }
  ],
  "analyses": [
@@ -976,6 +995,20 @@
     "platform",
     "archive",
     "digest"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "summary": "Kein neues Reset-Angebot in den geprüften Quellen. Fable-Frist unverändert, Duet-Preview-Resets abgelaufen. Für den 17.12. ist laut Hilfecenter Duet für Team in unterstützten Ländern vorgesehen, mit Ausnahmen bei der automatischen Aktivierung; kein neuer Reset dafür angekündigt. Fable Next bleibt ein unbestätigter Hinweis aus Claude-Code-Tests, ohne Modelltermin. Neue Plattform-Themen vom 16.12.: Rust-SDK und Anmeldung mit Claude in Beta, OpenTelemetry aus der Beta, Kostenanalyse nach Tags. Die unabhängigen Archive liefern keinen neuen Reset-Hinweis; LimitDigest-Stand 16.12. ohne angekündigten Folgetermin. Der X-Kanal ClaudeDevs war nicht direkt abrufbar.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "fablenext"
    ]
   }
  ]
