@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-17T10:49:40+01:00",
+ "as_of": "2026-12-18T10:49:29+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 17.12. fand keinen belegten Termin für einen weiteren allgemeinen Reset. Von den erfassten Angeboten laufen nur noch die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Die für den 17.12. angekündigte Duet-Aktivierung für Team in unterstützten Ländern ist kein neues Reset-Angebot.",
+  "text": "Die Tagesprüfung vom 18.12. fand keinen belegten Termin für einen weiteren allgemeinen Reset. Von den erfassten Angeboten laufen nur noch die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Duet ist laut Hilfecenter in unterstützten Ländern ohne Warteliste erhältlich; daraus folgt kein neuer Reset. Die Resets aus der Forschungs-Preview sind am 15.12. abgelaufen.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 (9.11.2026, vor 38 Tagen). TestingCatalog berichtet am 16.12., dass einzelne Claude-Code-Nutzer ein mögliches Test-Routing zu einem als „Fable Next“ bezeichneten Modell beobachtet haben. Die Berichte bestätigen weder die Modellidentität noch einen Starttermin oder einen Reset. Die neuen Plattform-Notizen betreffen unter anderem das Rust-SDK, OpenTelemetry und die Anmeldung mit Claude, keinen Modellstart.",
+  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 (9.11.2026, vor 39 Tagen). „Claude Conjectures“, am 17.12. vorgestellt, ist ein Forschungsprojekt, kein neues Modell. Die Berichte über mögliches „Fable Next“-Test-Routing bleiben unbestätigt. Es gibt weder einen belegten Modelltermin noch einen Hinweis auf einen daran geknüpften Reset.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -517,6 +517,15 @@
    "type": "Sekundärhinweis",
    "checked": "2026-12-17",
    "note": "Bericht vom 16.12. über Beobachtungen einzelner Tester in Claude Code. Kein Nachweis der Modellidentität, eines Starts oder eines Resets."
+  },
+  {
+   "id": "conjectures",
+   "title": "Anthropic: Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "publisher": "Anthropic",
+   "type": "Offizielle Ankündigung",
+   "checked": "2026-12-18",
+   "note": "Vorstellung eines Forschungsprojekts am 17.12.; kein Modellstart oder Reset."
   }
  ],
  "analyses": [
@@ -1009,6 +1018,21 @@
     "archive",
     "digest",
     "fablenext"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "summary": "Kein neues Reset-Angebot in den geprüften Quellen. Fable-Frist unverändert; Duet ist laut Hilfecenter in unterstützten Ländern ohne Warteliste verfügbar, ohne neue Reset-Zusage. Die neue Anthropic-Ankündigung Claude Conjectures betrifft ein Forschungsprojekt. Die Plattform-Notizen vom 17.12. betreffen Enterprise Frontier Safeguards, keinen Modellstart. Kein neuer offizieller Beleg für das gemeldete Fable-Next-Test-Routing. Die Reset-Archive liefern keinen neuen Termin (LimitDigest-Stand 17.12.); ClaudeDevs auf X war nicht direkt abrufbar.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "fablenext",
+    "conjectures"
    ]
   }
  ]
