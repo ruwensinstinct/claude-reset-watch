@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-18T10:49:29+01:00",
+ "as_of": "2026-12-19T10:49:40+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 18.12. fand keinen belegten Termin für einen weiteren allgemeinen Reset. Von den erfassten Angeboten laufen nur noch die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Duet ist laut Hilfecenter in unterstützten Ländern ohne Warteliste erhältlich; daraus folgt kein neuer Reset. Die Resets aus der Forschungs-Preview sind am 15.12. abgelaufen.",
+  "text": "Die Tagesprüfung vom 19.12. fand keinen belegten Termin für einen weiteren allgemeinen Reset. Der neu datierte französische Kurzbericht zum Full Reset beschreibt die bereits am 10.12. abgelaufene Aktion. Von den erfassten Angeboten laufen nur noch die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 (9.11.2026, vor 39 Tagen). „Claude Conjectures“, am 17.12. vorgestellt, ist ein Forschungsprojekt, kein neues Modell. Die Berichte über mögliches „Fable Next“-Test-Routing bleiben unbestätigt. Es gibt weder einen belegten Modelltermin noch einen Hinweis auf einen daran geknüpften Reset.",
+  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 (9.11.2026, vor 40 Tagen). Dario Amodei schrieb im November, Anthropic habe allgemeine Starts neuer Spitzenmodelle für bessere Schutzmaßnahmen pausiert und das Vortraining des nächsten Modells auf Januar verschoben. Januar bezeichnet den Trainingsbeginn, keinen Starttermin. Die Berichte über mögliches „Fable Next“-Test-Routing bestätigen weder die Modellidentität noch einen Start oder Reset.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -115,6 +115,14 @@
     "fablenext",
     "news",
     "platform"
+   ]
+  },
+  {
+   "title": "Trainingsplan ist kein Starttermin",
+   "state": "Primärquelle · November",
+   "text": "Dario Amodei berichtete im November von verschobenen allgemeinen Modellstarts und geplantem Vortraining ab Januar. Der Beitrag bestätigt weder ein bestimmtes Folgemodell noch dessen Startdatum.",
+   "sources": [
+    "frontierpace"
    ]
   }
  ],
@@ -526,6 +534,15 @@
    "type": "Offizielle Ankündigung",
    "checked": "2026-12-18",
    "note": "Vorstellung eines Forschungsprojekts am 17.12.; kein Modellstart oder Reset."
+  },
+  {
+   "id": "frontierpace",
+   "title": "Dario Amodei: We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "publisher": "Dario Amodei",
+   "type": "Primärquelle zum Entwicklungsstand",
+   "checked": "2026-12-19",
+   "note": "Der Beitrag aus dem November beschreibt zurückgestellte Modellstarts und den damaligen Plan, das nächste Vortraining auf Januar zu verschieben. Kein Termin für die Veröffentlichung eines Modells."
   }
  ],
  "analyses": [
@@ -1033,6 +1050,20 @@
     "digest",
     "fablenext",
     "conjectures"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "summary": "Kein neues Reset-Angebot in den geprüften Quellen. Ein französischer Kurzbericht mit Datum 19.12. nennt ausdrücklich die alte Frist 10.12.; kein neuer Full Reset. Fable-Frist und Duet-Ablauf unverändert. Amodeis November-Beitrag liefert Kontext zu verschobenen Modellstarts und zum Trainingsplan, aber keinen Starttermin. Neuere Artikel über Fable Next stützen sich weiter auf Testerberichte. Die Plattform-Notizen vom 18.12. betreffen MCP-Bilder, TLS und Plugins, keinen Modellstart. Reset-Archive ohne neuen Termin (LimitDigest-Stand 18.12.); ClaudeDevs auf X nicht direkt abrufbar.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "frontierpace"
    ]
   }
  ]
