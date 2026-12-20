@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-19T10:49:40+01:00",
+ "as_of": "2026-12-20T11:08:59+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 19.12. fand keinen belegten Termin für einen weiteren allgemeinen Reset. Der neu datierte französische Kurzbericht zum Full Reset beschreibt die bereits am 10.12. abgelaufene Aktion. Von den erfassten Angeboten laufen nur noch die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin.",
+  "text": "Die Tagesprüfung vom 20.12. fand keinen bestätigten Termin für einen weiteren allgemeinen Reset. Die älteren Full- und Duet-Preview-Resets sind abgelaufen. Von den erfassten Aktionen bleiben die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Sie stellen auf Fable verbrauchte Wochennutzung wieder her und sind kein neuer Full Reset.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 (9.11.2026, vor 40 Tagen). Dario Amodei schrieb im November, Anthropic habe allgemeine Starts neuer Spitzenmodelle für bessere Schutzmaßnahmen pausiert und das Vortraining des nächsten Modells auf Januar verschoben. Januar bezeichnet den Trainingsbeginn, keinen Starttermin. Die Berichte über mögliches „Fable Next“-Test-Routing bestätigen weder die Modellidentität noch einen Start oder Reset.",
+  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 vom 9.11.2026 (vor 41 Tagen). In den offiziellen Modellübersichten findet sich kein bestätigter Start von Fable 5.3 oder Opus 5.6. Veröffentlichte Datumsfenster leiten sich aus früheren Release-Abständen oder Schätzungen ab, nicht aus einer Ankündigung. Auch das gemeldete Fable-Next-Test-Routing bleibt unbestätigt. Aus keinem dieser Hinweise folgt ein Reset-Termin.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -543,6 +543,15 @@
    "type": "Primärquelle zum Entwicklungsstand",
    "checked": "2026-12-19",
    "note": "Der Beitrag aus dem November beschreibt zurückgestellte Modellstarts und den damaligen Plan, das nächste Vortraining auf Januar zu verschieben. Kein Termin für die Veröffentlichung eines Modells."
+  },
+  {
+   "id": "modelindex",
+   "title": "Anthropic: Modellankündigungen",
+   "url": "https://www.anthropic.com/news/models",
+   "publisher": "Anthropic",
+   "type": "Offizielles Modellarchiv",
+   "checked": "2026-12-20",
+   "note": "Abgleich aktuell veröffentlichter Modelle mit sekundären Berichten über mögliche Nachfolger."
   }
  ],
  "analyses": [
@@ -1064,6 +1073,20 @@
     "archive",
     "digest",
     "frontierpace"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "summary": "Kein neues Reset-Angebot und keine geänderte Frist gefunden. Neuere Ratgeber zum Full Reset beschreiben die am 10.12. beendete Aktion. Das Hilfecenter nennt weiter den 15.12. für Duet und den 8.3.2027, 23:59 PT, für die verbleibenden Fable-Resets. Spekulative Termine zu Fable 5.3 und Opus 5.6 haben keine Bestätigung in den offiziellen Modellübersichten. Die Plattform-Einträge reichen bis 18.12. (MCP-Bilder, TLS und Plugins), ohne Modellstart. Unabhängige Reset-Archive ohne Folgetermin (LimitDigest-Stand 19.12.); ClaudeDevs auf X nicht direkt abrufbar.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "modelindex"
    ]
   }
  ]
