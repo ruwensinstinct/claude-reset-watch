@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-20T11:08:59+01:00",
+ "as_of": "2026-12-21T11:06:53+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 20.12. fand keinen bestätigten Termin für einen weiteren allgemeinen Reset. Die älteren Full- und Duet-Preview-Resets sind abgelaufen. Von den erfassten Aktionen bleiben die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Sie stellen auf Fable verbrauchte Wochennutzung wieder her und sind kein neuer Full Reset.",
+  "text": "Die Tagesprüfung vom 21.12. fand keinen bestätigten Termin für einen weiteren Zusatz-Reset. Das erfasste Fable-Angebot für bestimmte Tarife läuft bis 9.3.2027, 08:59 Uhr Berlin. Beim Wochenlimit wird nur auf Fable verbrauchte Nutzung erstattet. Ein vorhandenes Fünf-Stunden-Limit wird vollständig aufgefüllt. Verbrauch auf anderen Modellen bleibt beim Wochenlimit angerechnet; die Obergrenze steigt nicht.",
   "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 vom 9.11.2026 (vor 41 Tagen). In den offiziellen Modellübersichten findet sich kein bestätigter Start von Fable 5.3 oder Opus 5.6. Veröffentlichte Datumsfenster leiten sich aus früheren Release-Abständen oder Schätzungen ab, nicht aus einer Ankündigung. Auch das gemeldete Fable-Next-Test-Routing bleibt unbestätigt. Aus keinem dieser Hinweise folgt ein Reset-Termin.",
+  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 vom 9.11.2026 (vor 42 Tagen). Die offiziellen Modellseiten liefern keinen Starttermin für einen Nachfolger. Berichte über „Fable Next“ und „Opus Next“ bleiben unbestätigt; weder aus den Testerberichten noch aus einem geplanten Trainingsbeginn lässt sich ein Veröffentlichungs- oder Reset-Termin ableiten.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -552,6 +552,15 @@
    "type": "Offizielles Modellarchiv",
    "checked": "2026-12-20",
    "note": "Abgleich aktuell veröffentlichter Modelle mit sekundären Berichten über mögliche Nachfolger."
+  },
+  {
+   "id": "usagebasics",
+   "title": "Claude Help Center: How do usage and length limits work?",
+   "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+   "publisher": "Claude Help Center",
+   "type": "Offizielle Hilfe",
+   "checked": "2026-12-21",
+   "note": "Erklärt reguläre Fünf-Stunden- und Wochenzyklen; diese sind keine Zusatz-Resets."
   }
  ],
  "analyses": [
@@ -1087,6 +1096,21 @@
     "archive",
     "digest",
     "modelindex"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "summary": "Kein neues Reset-Angebot und keine geänderte Frist gefunden. Die Hilfe unterscheidet reguläre Quotenzyklen vom Fable-Angebot: Der Fable-Reset erstattet den Fable-Anteil der Wochennutzung und füllt ein vorhandenes Fünf-Stunden-Limit auf. Keine Änderung an der Wochenobergrenze; die auf anderen Modellen verbrauchte Wochennutzung bleibt angerechnet. Offizielle Modellübersicht ohne neuen Start; letzte Plattform-Notizen vom 18.12. ohne Reset-Bezug. Reset-Archive ohne neue Aktion (LimitDigest-Stand 20.12.); ClaudeDevs auf X nicht direkt abrufbar.",
+   "checked_sources": [
+    "help",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "modelindex",
+    "usagebasics"
    ]
   }
  ]
