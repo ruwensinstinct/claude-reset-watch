@@ -1,15 +1,28 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-21T11:06:53+01:00",
+ "as_of": "2026-12-21T20:54:33+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Tagesprüfung vom 21.12. fand keinen bestätigten Termin für einen weiteren Zusatz-Reset. Das erfasste Fable-Angebot für bestimmte Tarife läuft bis 9.3.2027, 08:59 Uhr Berlin. Beim Wochenlimit wird nur auf Fable verbrauchte Nutzung erstattet. Ein vorhandenes Fünf-Stunden-Limit wird vollständig aufgefüllt. Verbrauch auf anderen Modellen bleibt beim Wochenlimit angerechnet; die Obergrenze steigt nicht.",
+  "text": "Nachtrag vom 21.12., abends: Claude bestätigt einen einmaligen Feiertags-Full-Reset bis 25.12., 08:59 Uhr Berlin. Daneben zählt neue Nutzung bei berechtigten Tarifen bis 4.1.2027, 01:00 Uhr Berlin, halb gegen die Tariflimits. Der Boost leert keine Nutzungsbalken. Reguläre Reset-Termine bleiben auch nach dem einmaligen Full Reset gleich. Für eine weitere Aktion nach dieser gibt es in den geprüften Quellen keinen bestätigten Termin.",
   "release": "Kein nächster Modelltermin bestätigt.",
   "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 vom 9.11.2026 (vor 42 Tagen). Die offiziellen Modellseiten liefern keinen Starttermin für einen Nachfolger. Berichte über „Fable Next“ und „Opus Next“ bleiben unbestätigt; weder aus den Testerberichten noch aus einem geplanten Trainingsbeginn lässt sich ein Veröffentlichungs- oder Reset-Termin ableiten.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
+  {
+   "title": "Feiertage 2026: einmaliger Full Reset",
+   "label": "Alle Modelle · Sitzungs- und Wochenlimits",
+   "scope": "Berechtigte Pro · Max · Ultra · Team · sitzbasierte Enterprise-Tarife",
+   "announced": "2026-12-21",
+   "expires": "2026-12-24T23:59:00-08:00",
+   "deadline": "25. Dezember 2026 · 08:59 Uhr Berlin",
+   "text": "Einmalig und manuell in Settings > Usage einlösbar. Der Tarif muss vor dem 21.12. um 19:00 Uhr Berlin begonnen haben; bei Sitzplänen muss auch der Sitz vor dem Stichtag hinzugefügt worden sein. Der Reset löscht die laufende Fünf-Stunden- und Wochennutzung einschließlich Fable. Reguläre Reset-Zeiten bleiben unverändert. Nicht für Free, nutzungsbasierte Enterprise-Pläne und weitere ausgeschlossene Konten. Der automatische Nutzungsboost ist davon getrennt.",
+   "sources": [
+    "holiday26",
+    "help"
+   ]
+  },
   {
    "title": "Full Reset",
    "label": "Alle Modelle · alle Limits",
@@ -127,6 +140,17 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-21",
+   "title": "Feiertagsaktion: Full Reset und bis zu doppelte Nutzung",
+   "kind": "Einlösbarer Reset",
+   "scope": "Berechtigte Pro · Max · Ultra · Team · sitzbasierte Enterprise-Tarife",
+   "detail": "Ein einmaliger Full Reset für berechtigte Tarife bzw. Sitze vor dem Stichtag (21.12., 10:00 PT). Einlösung bis 24.12., 23:59 PT (25.12., 08:59 Berlin). Separater automatischer Boost: Neue Nutzung zählt vom 21.12., 20:00 Uhr, bis 4.1.2027, 01:00 Uhr Berlin, halb gegen die Tariflimits. Der Boost setzt nichts zurück und gilt nicht für API oder Nutzungsguthaben. Fable auf Pro und Team-Standardsitzen läuft weiter über Guthaben.",
+   "evidence": "bestätigt",
+   "sources": [
+    "holiday26"
+   ]
+  },
   {
    "date": "2026-12-15",
    "title": "Duet-Resets der Research Preview abgelaufen",
@@ -561,6 +585,15 @@
    "type": "Offizielle Hilfe",
    "checked": "2026-12-21",
    "note": "Erklärt reguläre Fünf-Stunden- und Wochenzyklen; diese sind keine Zusatz-Resets."
+  },
+  {
+   "id": "holiday26",
+   "title": "Claude Help Center: Holiday 2026 usage promotion",
+   "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+   "publisher": "Claude Help Center",
+   "type": "Offizielle Bedingungen",
+   "checked": "2026-12-21",
+   "note": "Bestätigt zwei getrennte Extras: automatischen Nutzungsboost und einen einmaligen Full Reset mit früherer Frist. Enthält Stichtage, Ausschlüsse und Regeln für Fable."
   }
  ],
  "analyses": [
@@ -1110,6 +1143,15 @@
     "archive",
     "digest",
     "modelindex",
+    "usagebasics"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "summary": "Abendnachtrag nach der Tagesprüfung: Das Claude-Hilfecenter bestätigt die Feiertagsaktion. Der automatische Boost begann um 20:00 Uhr Berlin und endet am 4.1.2027 um 01:00 Uhr Berlin. Für berechtigte Bestandspläne und Sitze ist separat ein einmaliger Full Reset bis 25.12. um 08:59 Uhr Berlin (24.12., 23:59 PT) einlösbar. Das ändert die üblichen Reset-Zeiten nicht. Der Boost gilt für Tariflimits, nicht für API oder Nutzungsguthaben.",
+   "checked_sources": [
+    "holiday26",
+    "help",
     "usagebasics"
    ]
   }
