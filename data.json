@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-21T20:54:33+01:00",
+ "as_of": "2026-12-22T11:07:25+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Nachtrag vom 21.12., abends: Claude bestätigt einen einmaligen Feiertags-Full-Reset bis 25.12., 08:59 Uhr Berlin. Daneben zählt neue Nutzung bei berechtigten Tarifen bis 4.1.2027, 01:00 Uhr Berlin, halb gegen die Tariflimits. Der Boost leert keine Nutzungsbalken. Reguläre Reset-Termine bleiben auch nach dem einmaligen Full Reset gleich. Für eine weitere Aktion nach dieser gibt es in den geprüften Quellen keinen bestätigten Termin.",
-  "release": "Kein nächster Modelltermin bestätigt.",
-  "release_text": "Der jüngste bestätigte Modellstart in den geprüften Quellen bleibt Fable 5.2 / Mythos 5.2 vom 9.11.2026 (vor 42 Tagen). Die offiziellen Modellseiten liefern keinen Starttermin für einen Nachfolger. Berichte über „Fable Next“ und „Opus Next“ bleiben unbestätigt; weder aus den Testerberichten noch aus einem geplanten Trainingsbeginn lässt sich ein Veröffentlichungs- oder Reset-Termin ableiten.",
+  "text": "Die Feiertagsaktion ist bestätigt: Ein einmaliger Full Reset ist für berechtigte Konten bis 25.12. um 08:59 Uhr Berlin einlösbar. Der getrennte automatische Boost läuft bis 4.1.2027 um 01:00 Uhr Berlin. Neue Nutzung zählt dabei halb gegen die Tariflimits. Die regulären Reset-Termine bleiben gleich. Anthropic nennt dieselbe Aktion auch zum Start von Opus 5.6 und Sonnet 5.6; daraus folgt kein zweiter Reset.",
+  "release": "Opus 5.6 und Sonnet 5.6 sind da.",
+  "release_text": "Anthropic veröffentlichte beide Modelle am 21.12.2026. Sie sind in den Claude-Apps und in Claude Code für bezahlte Tarife verfügbar; Sonnet 5.6 gibt es in den Claude-Apps auch für Free. Bei Enterprise ist laut App-Changelog zunächst eine Freigabe durch den Owner nötig. Für einen weiteren Modellstart ist kein Termin bestätigt. Die Testerberichte zu „Fable Next“ bestätigen weiterhin keinen öffentlichen Start.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
  },
  "offers": [
@@ -78,10 +78,12 @@
   {
    "title": "Release als Anlass",
    "state": "Direkt belegt",
-   "text": "Der Modellstart vom 9. November kam mit Fable-Resets. Ein echtes Beispiel, aber keine Garantie für künftige Starts.",
+   "text": "Zum Fable-Start am 9.11. gab es Fable-Resets. Die Ankündigung zu Opus 5.6 und Sonnet 5.6 vom 21.12. nennt den Feiertags-Reset. Beides sind belegte Beispiele, keine Garantie für künftige Modellstarts.",
    "sources": [
     "launch",
-    "promo"
+    "promo",
+    "launch56",
+    "holiday26"
    ]
   },
   {
@@ -133,13 +135,27 @@
   {
    "title": "Trainingsplan ist kein Starttermin",
    "state": "Primärquelle · November",
-   "text": "Dario Amodei berichtete im November von verschobenen allgemeinen Modellstarts und geplantem Vortraining ab Januar. Der Beitrag bestätigt weder ein bestimmtes Folgemodell noch dessen Startdatum.",
+   "text": "Amodeis damaliger Trainingsplan bestätigte keinen Starttermin. Die Veröffentlichung von Opus 5.6 und Sonnet 5.6 am 21.12. ist separat offiziell belegt.",
    "sources": [
-    "frontierpace"
+    "frontierpace",
+    "launch56"
    ]
   }
  ],
  "events": [
+  {
+   "date": "2026-12-21",
+   "title": "Opus 5.6 und Sonnet 5.6 veröffentlicht",
+   "kind": "Modellstart",
+   "scope": "Claude-Apps · Claude Code · API",
+   "detail": "Die Launch-Ankündigung nennt denselben einmaligen Feiertags-Full-Reset und automatischen Nutzungsboost. Kein zusätzlicher Reset neben der Feiertagsaktion. Sonnet 5.6 ist in den Claude-Apps auch im Free-Tarif verfügbar; der Reset ist dort nicht enthalten.",
+   "evidence": "bestätigt",
+   "sources": [
+    "launch56",
+    "apps56",
+    "holiday26"
+   ]
+  },
   {
    "date": "2026-12-21",
    "title": "Feiertagsaktion: Full Reset und bis zu doppelte Nutzung",
@@ -594,6 +610,24 @@
    "type": "Offizielle Bedingungen",
    "checked": "2026-12-21",
    "note": "Bestätigt zwei getrennte Extras: automatischen Nutzungsboost und einen einmaligen Full Reset mit früherer Frist. Enthält Stichtage, Ausschlüsse und Regeln für Fable."
+  },
+  {
+   "id": "launch56",
+   "title": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "publisher": "Anthropic",
+   "type": "Offizielle Ankündigung",
+   "checked": "2026-12-22",
+   "note": "Modellstart vom 21.12.; die Ankündigung nennt die Feiertagsaktion mit einem einmaligen Reset und separatem Boost."
+  },
+  {
+   "id": "apps56",
+   "title": "Claude Changelog: Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+   "publisher": "Claude by Anthropic",
+   "type": "Offizielle Release-Notiz",
+   "checked": "2026-12-22",
+   "note": "App- und Claude-Code-Verfügbarkeit, Sonnet 5.6 auch in den Free-Apps; Enterprise-Freigabe zunächst per Owner."
   }
  ],
  "analyses": [
@@ -1153,6 +1187,22 @@
     "holiday26",
     "help",
     "usagebasics"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "summary": "Opus 5.6 und Sonnet 5.6 seit 21.12. offiziell veröffentlicht. Newsroom, Launch-Ankündigung, App-Changelog und Plattform-Notizen stimmen zum Datum überein. Die Launch-Ankündigung verweist auf den bereits dokumentierten Feiertags-Reset und Boost, keinen zweiten Reset. Offizielle Fristen unverändert: 25.12., 08:59 Uhr Berlin für den Reset, 4.1.2027, 01:00 Uhr Berlin für den Boost. Fable-Frist unverändert. Archive als ergänzende Hinweise geprüft; ClaudeDevs auf X nicht direkt abrufbar.",
+   "checked_sources": [
+    "holiday26",
+    "promo",
+    "duet",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "modelindex",
+    "launch56",
+    "apps56"
    ]
   }
  ]
