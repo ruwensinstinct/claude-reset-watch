@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-22T11:07:25+01:00",
+ "as_of": "2026-12-23T11:07:50+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Die Feiertagsaktion ist bestätigt: Ein einmaliger Full Reset ist für berechtigte Konten bis 25.12. um 08:59 Uhr Berlin einlösbar. Der getrennte automatische Boost läuft bis 4.1.2027 um 01:00 Uhr Berlin. Neue Nutzung zählt dabei halb gegen die Tariflimits. Die regulären Reset-Termine bleiben gleich. Anthropic nennt dieselbe Aktion auch zum Start von Opus 5.6 und Sonnet 5.6; daraus folgt kein zweiter Reset.",
+  "text": "Der einmalige Feiertags-Full-Reset ist bis Freitag, 25.12., 08:59 Uhr Berlin einlösbar (in der offiziellen US-Pazifikzeit: 24.12., 23:59 Uhr). Bis dahin lässt er sich auch vor Erreichen eines Limits einsetzen. Er ändert die regulären Reset-Termine nicht. Der automatische Boost läuft getrennt bis 4.1.2027, 01:00 Uhr Berlin. Ein zweiter Feiertags-Reset ist nicht angekündigt.",
   "release": "Opus 5.6 und Sonnet 5.6 sind da.",
   "release_text": "Anthropic veröffentlichte beide Modelle am 21.12.2026. Sie sind in den Claude-Apps und in Claude Code für bezahlte Tarife verfügbar; Sonnet 5.6 gibt es in den Claude-Apps auch für Free. Bei Enterprise ist laut App-Changelog zunächst eine Freigabe durch den Owner nötig. Für einen weiteren Modellstart ist kein Termin bestätigt. Die Testerberichte zu „Fable Next“ bestätigen weiterhin keinen öffentlichen Start.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
@@ -1202,6 +1202,19 @@
     "digest",
     "modelindex",
     "launch56",
+    "apps56"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "summary": "Offizielle Feiertagsbedingungen und Fristen unverändert. Die spätere Frist für den Boost verlängert nicht die frühere Einlösefrist des Full Reset. Der Boost gilt für passende Alt-Konten bzw. Organisationen auch bei späterem Tarifbeginn oder Sitzbeitritt; für den Reset zählt zusätzlich der Tarif- bzw. Sitzstichtag. LimitDigest führt inzwischen dieselbe Feiertagsaktion und den Ablauf, keinen zweiten Reset (Stand 22.12.); ClaudeDevs auf X nicht direkt abrufbar. Offizieller jüngster Modellstart bleibt Opus 5.6 und Sonnet 5.6 vom 21.12. Plattform-Notizen vom 22.12. zu Analytics, Tag-API und fortsetzbaren API-Antworten betreffen keinen Sonder-Reset. Fable-Angebot unverändert.",
+   "checked_sources": [
+    "holiday26",
+    "promo",
+    "news",
+    "platform",
+    "archive",
+    "digest",
     "apps56"
    ]
   }
