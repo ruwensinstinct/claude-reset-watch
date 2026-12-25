@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-24T11:06:46+01:00",
+ "as_of": "2026-12-25T11:06:52+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
-  "text": "Der einmalige Feiertags-Full-Reset läuft in Deutschland erst am Freitag, 25.12., um 08:59 Uhr ab. Die offizielle US-Frist lautet Donnerstag, 24.12., 23:59 Uhr Pazifikzeit. Ein unbenutzter Reset verfällt; die Einlösung in Settings > Usage kann nicht rückgängig gemacht werden und verschiebt die regulären Reset-Termine nicht. Der automatische Boost läuft unabhängig davon bis 4.1.2027, 01:00 Uhr Berlin. Ein weiterer Reset ist in den geprüften Quellen nicht angekündigt.",
+  "text": "Der einmalige Feiertags-Full-Reset ist am 25.12. um 08:59 Uhr Berlin abgelaufen. Der automatische Feiertagsboost läuft getrennt davon bis 4.1.2027, 01:00 Uhr Berlin: Neue Nutzung zählt bei berechtigten Tarifen weiter halb gegen die Tariflimits. Ein neuer Full Reset ist in den geprüften Quellen nicht angekündigt. Einlösbar bleiben die Fable-Resets für bestimmte Tarife bis 9.3.2027, 08:59 Uhr Berlin. Sie erstatten beim Wochenlimit nur den Fable-Verbrauch.",
   "release": "Opus 5.6 und Sonnet 5.6 sind da.",
   "release_text": "Anthropic veröffentlichte beide Modelle am 21.12.2026. Sie sind in den Claude-Apps und in Claude Code für bezahlte Tarife verfügbar; Sonnet 5.6 gibt es in den Claude-Apps auch für Free. Bei Enterprise ist laut App-Changelog zunächst eine Freigabe durch den Owner nötig. Für einen weiteren Modellstart ist kein Termin bestätigt. Die Testerberichte zu „Fable Next“ bestätigen weiterhin keinen öffentlichen Start.",
   "method": "Modellstarts sind ein möglicher Anlass, kein Fahrplan. Die Fable-5.2-Aktion belegt einen konkreten Zusammenhang. Der Full Reset am Folgetag nennt zusätzlich Verbrauchsprobleme. Die historische Stichprobe ist unvollständig und überwiegend noch sekundär belegt. Deshalb gibt es hier keinen scheinpräzisen Tages-Prozentwert."
@@ -143,6 +143,18 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-25",
+   "title": "Feiertags-Full-Reset abgelaufen, Nutzungsboost läuft weiter",
+   "kind": "Ablauf",
+   "scope": "Berechtigte Pro · Max · Ultra · Team · sitzbasierte Enterprise-Tarife",
+   "detail": "Die Einlösefrist für den einmaligen Full Reset endete am 24.12. um 23:59 Uhr Pazifikzeit (25.12., 08:59 Uhr Berlin). Nicht eingelöste Resets verfallen. Der automatische Boost läuft weiter bis 4.1.2027, 01:00 Uhr Berlin. Ein Ersatz-Reset ist nicht angekündigt.",
+   "evidence": "bestätigt",
+   "sources": [
+    "holiday26",
+    "launch56"
+   ]
+  },
   {
    "date": "2026-12-21",
    "title": "Opus 5.6 und Sonnet 5.6 veröffentlicht",
@@ -1230,6 +1242,20 @@
     "archive",
     "digest",
     "apps56"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "summary": "Der Feiertags-Full-Reset ist nach den unveränderten offiziellen Bedingungen heute um 08:59 Uhr Berlin abgelaufen. Der automatische Boost bleibt bis 4.1.2027, 01:00 Uhr Berlin aktiv. Die Fable-Frist für weitere berechtigte Tarife ist unverändert. Neuere Sekundärberichte unterscheiden Ablauf und Boost, kein Hinweis auf einen zweiten Reset. LimitDigest-Stand 24.12.; ClaudeDevs auf X nicht direkt abrufbar. Opus 5.6 und Sonnet 5.6 vom 21.12. bleiben der jüngste bestätigte Modellstart in den geprüften Quellen; die Plattform-Notizen reichen bis 22.12.",
+   "checked_sources": [
+    "holiday26",
+    "promo",
+    "news",
+    "platform",
+    "archive",
+    "digest",
+    "apps56",
+    "launch56"
    ]
   }
  ]
