@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-25T11:06:52+01:00",
+ "as_of": "2026-12-26T11:11:43+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
@@ -139,6 +139,16 @@
    "sources": [
     "frontierpace",
     "launch56"
+   ]
+  },
+  {
+   "title": "Resets vor Ablaufdatum verschwunden",
+   "state": "Unbestätigter Nutzerbericht",
+   "text": "In offenen GitHub-Issues melden Nutzer von Pro-, Max- und Ultra-Konten, dass in Settings > Usage angezeigte Resets vor ihrem Ablaufdatum verschwunden sind, teils mit Ablauf 3. oder 4. Januar, oder dass ein Klick auf „Reset for free“ nichts bewirkte. Anthropic hat in den gelesenen Threads nicht öffentlich geantwortet, die Statusseite meldet keine Störung. Die offiziellen Bedingungen zum Feiertags-Reset sind unverändert. Wie viele Konten betroffen sind, lässt sich von außen nicht prüfen.",
+   "sources": [
+    "issues",
+    "holiday26",
+    "status"
    ]
   }
  ],
@@ -440,7 +450,7 @@
    "url": "https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers",
    "publisher": "Claude Help Center",
    "type": "Offizielle Bedingungen",
-   "checked": "2026-11-11",
+   "checked": "2026-12-26",
    "note": "Tarife, Stichtag, Wirkung und getrennte Ablaufzeiten der Launch-Angebote."
   },
   {
@@ -449,7 +459,7 @@
    "url": "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset",
    "publisher": "Claude Help Center",
    "type": "Offizielle Hilfe",
-   "checked": "2026-11-11",
+   "checked": "2026-12-26",
    "note": "Einlösung unter Settings > Usage; normale Wochenzyklen bleiben bestehen."
   },
   {
@@ -467,7 +477,7 @@
    "url": "https://www.anthropic.com/news",
    "publisher": "Anthropic",
    "type": "Offizielles Nachrichtenarchiv",
-   "checked": "2026-11-11",
+   "checked": "2026-12-26",
    "note": "Auf neue Modellankündigungen und Hinweise geprüft."
   },
   {
@@ -476,7 +486,7 @@
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "publisher": "Claude Platform",
    "type": "Technisches Changelog",
-   "checked": "2026-11-11",
+   "checked": "2026-12-26",
    "note": "Modellveröffentlichungen von Software-Updates unterscheiden."
   },
   {
@@ -494,7 +504,7 @@
    "url": "https://claudereset.org/timeline/",
    "publisher": "claudereset.org",
    "type": "Unabhängiges Community-Archiv",
-   "checked": "2026-11-11",
+   "checked": "2026-12-26",
    "note": "Historische Recherchehinweise, keine Vollständigkeitsgarantie. Archiv vermischt teils globale und einlösbare Resets; hier getrennt klassifiziert."
   },
   {
@@ -503,7 +513,7 @@
    "url": "https://limitdigest.com/resets/claude/log/",
    "publisher": "LimitDigest",
    "type": "Unabhängiger Tracker",
-   "checked": "2026-11-11",
+   "checked": "2026-12-26",
    "note": "Zum Gegenprüfen und Auffinden von Primärquellen, nicht als alleiniger Verfügbarkeitsbeleg."
   },
   {
@@ -611,7 +621,7 @@
    "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
    "publisher": "Claude Help Center",
    "type": "Offizielle Hilfe",
-   "checked": "2026-12-21",
+   "checked": "2026-12-26",
    "note": "Erklärt reguläre Fünf-Stunden- und Wochenzyklen; diese sind keine Zusatz-Resets."
   },
   {
@@ -620,7 +630,7 @@
    "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
    "publisher": "Claude Help Center",
    "type": "Offizielle Bedingungen",
-   "checked": "2026-12-21",
+   "checked": "2026-12-26",
    "note": "Bestätigt zwei getrennte Extras: automatischen Nutzungsboost und einen einmaligen Full Reset mit früherer Frist. Enthält Stichtage, Ausschlüsse und Regeln für Fable."
   },
   {
@@ -629,7 +639,7 @@
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "publisher": "Anthropic",
    "type": "Offizielle Ankündigung",
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "note": "Modellstart vom 21.12.; die Ankündigung nennt die Feiertagsaktion mit einem einmaligen Reset und separatem Boost."
   },
   {
@@ -638,8 +648,26 @@
    "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
    "publisher": "Claude by Anthropic",
    "type": "Offizielle Release-Notiz",
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "note": "App- und Claude-Code-Verfügbarkeit, Sonnet 5.6 auch in den Free-Apps; Enterprise-Freigabe zunächst per Owner."
+  },
+  {
+   "id": "issues",
+   "title": "GitHub-Issues: vorzeitig verschwundene Resets",
+   "url": "https://github.com/anthropics/claude-code/issues/120099",
+   "publisher": "Nutzerberichte im Repository anthropics/claude-code",
+   "type": "Selbstberichte, keine offizielle Bestätigung",
+   "checked": "2026-12-26",
+   "note": "Issues #120099 und #120531 am 26.12. im Original gelesen: offen, Selbstberichte von Pro-, Max- und Ultra-Konten, in den gelesenen Threads kein öffentlicher Anthropic-Kommentar. Belegt die Berichte, nicht Ursache, Häufigkeit oder eine offizielle Aussage."
+  },
+  {
+   "id": "status",
+   "title": "Claude Status",
+   "url": "https://status.anthropic.com/",
+   "publisher": "Anthropic",
+   "type": "Offizielle Statusseite",
+   "checked": "2026-12-26",
+   "note": "Am 26.12. alle Dienste betriebsbereit, keine Störungsmeldung zu Limits oder Resets."
   }
  ],
  "analyses": [
@@ -1254,6 +1282,23 @@
     "platform",
     "archive",
     "digest",
+    "apps56",
+    "launch56"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "summary": "Am 26.12. kein neuer außerplanmäßiger Reset und kein neuer Modellstart in den geprüften Quellen. Der Feiertagsboost läuft unverändert bis 4.1.2027, 01:00 Uhr Berlin, die Fable-Frist für weitere berechtigte Tarife bleibt der 9.3.2027, 08:59 Uhr Berlin. Newsroom, Plattform-Notizen und Claude-Apps-Changelog reichen weiterhin nur bis 21./22.12.; LimitDigest-Stand 25.12., claudereset.org ohne neuen Reset, Statusseite ohne Störung. Neu als unbestätigter Nutzerbericht dokumentiert: offene GitHub-Issues über vorzeitig verschwundene oder wirkungslose Resets, ohne öffentliche Antwort von Anthropic. ClaudeDevs auf X weiterhin nicht direkt abrufbar.",
+   "checked_sources": [
+    "holiday26",
+    "promo",
+    "help",
+    "news",
+    "platform",
+    "digest",
+    "archive",
+    "issues",
+    "status",
     "apps56",
     "launch56"
    ]
