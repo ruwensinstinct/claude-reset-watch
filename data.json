@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2027-01-01T11:09:21+01:00",
+ "as_of": "2027-01-02T11:09:35+01:00",
  "timezone": "Europe/Berlin",
  "forecast": {
   "label": "Offen. Nicht seriös bezifferbar.",
@@ -144,7 +144,7 @@
   {
    "title": "Resets vor Ablaufdatum verschwunden",
    "state": "Unbestätigter Nutzerbericht",
-   "text": "Rund 71 Kommentare in einem offenen GitHub-Issue und mehrere verknüpfte Issues melden Nutzer von Pro-, Max-, Ultra- und Team-Konten, dass in Settings > Usage angezeigte Resets vor ihrem Ablaufdatum verschwunden sind, häufig direkt nachdem sie einen anderen Reset eingelöst hatten, oder dass ein Klick auf „Reset for free“ nichts bewirkte. Mehrere nennen einen zweiten Reset mit Ablauf 3. Januar; offizielle Bedingungen und Launch-Ankündigung nennen für den Feiertags-Reset den 24.12., 23:59 Uhr Pazifikzeit und beschreiben einen Reset mit Januar-Ablauf nicht, sodass eine Verwechslung mit dem Boost-Ende möglich ist. Anthropic hat in den gelesenen Threads nicht öffentlich geantwortet, der Support-Kanal laut Berichten nicht erstattet; die Statusseite meldet keine Störung. Ein älteres Issue beschreibt dasselbe Muster seit November. Wie viele Konten betroffen sind, lässt sich von außen nicht prüfen.",
+   "text": "Rund 72 Kommentare in einem offenen GitHub-Issue und mehrere verknüpfte Issues melden Nutzer von Pro-, Max-, Ultra- und Team-Konten, dass in Settings > Usage angezeigte Resets vor ihrem Ablaufdatum verschwunden sind, häufig direkt nachdem sie einen anderen Reset eingelöst hatten, oder dass ein Klick auf „Reset for free“ nichts bewirkte. Mehrere nennen einen zweiten Reset mit Ablauf 3. Januar; offizielle Bedingungen und Launch-Ankündigung nennen für den Feiertags-Reset den 24.12., 23:59 Uhr Pazifikzeit und beschreiben einen Reset mit Januar-Ablauf nicht, sodass eine Verwechslung mit dem Boost-Ende möglich ist. Anthropic hat in den gelesenen Threads nicht öffentlich geantwortet, der Support-Kanal laut Berichten nicht erstattet; die Statusseite meldet keine Störung. Ein älteres Issue beschreibt dasselbe Muster seit November. Wie viele Konten betroffen sind, lässt sich von außen nicht prüfen.",
    "sources": [
     "issues",
     "press",
@@ -451,7 +451,7 @@
    "url": "https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers",
    "publisher": "Claude Help Center",
    "type": "Offizielle Bedingungen",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Tarife, Stichtag, Wirkung und getrennte Ablaufzeiten der Launch-Angebote."
   },
   {
@@ -460,7 +460,7 @@
    "url": "https://support.claude.com/en/articles/17007452-what-is-a-limit-reset",
    "publisher": "Claude Help Center",
    "type": "Offizielle Hilfe",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Einlösung unter Settings > Usage; normale Wochenzyklen bleiben bestehen."
   },
   {
@@ -478,7 +478,7 @@
    "url": "https://www.anthropic.com/news",
    "publisher": "Anthropic",
    "type": "Offizielles Nachrichtenarchiv",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Auf neue Modellankündigungen und Hinweise geprüft."
   },
   {
@@ -487,7 +487,7 @@
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
    "publisher": "Claude Platform",
    "type": "Technisches Changelog",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Modellveröffentlichungen von Software-Updates unterscheiden."
   },
   {
@@ -505,7 +505,7 @@
    "url": "https://claudereset.org/timeline/",
    "publisher": "claudereset.org",
    "type": "Unabhängiges Community-Archiv",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Historische Recherchehinweise, keine Vollständigkeitsgarantie. Archiv vermischt teils globale und einlösbare Resets; hier getrennt klassifiziert."
   },
   {
@@ -514,7 +514,7 @@
    "url": "https://limitdigest.com/resets/claude/log/",
    "publisher": "LimitDigest",
    "type": "Unabhängiger Tracker",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Zum Gegenprüfen und Auffinden von Primärquellen, nicht als alleiniger Verfügbarkeitsbeleg. Stand 1.1.2027 ohne neuen Reset; führt zusätzlich ein Duet-Promoguthaben mit Ablauf 8.1.2027 als kommenden Termin, das nicht zu den Resets zählt."
   },
   {
@@ -631,7 +631,7 @@
    "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
    "publisher": "Claude Help Center",
    "type": "Offizielle Bedingungen",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "note": "Bestätigt zwei getrennte Extras: automatischen Nutzungsboost und einen einmaligen Full Reset mit früherer Frist. Enthält Stichtage, Ausschlüsse und Regeln für Fable."
   },
   {
@@ -658,8 +658,8 @@
    "url": "https://github.com/anthropics/claude-code/issues/120099",
    "publisher": "Nutzerberichte im Repository anthropics/claude-code",
    "type": "Selbstberichte, keine offizielle Bestätigung",
-   "checked": "2027-01-01",
-   "note": "Issue #120099 am 1.1.2027 gelesen: weiter offen, zuletzt aktualisiert 1.1., 05:09 UTC, rund 71 Kommentare von Pro-, Max-, Ultra- und Team-Konten, kein öffentlicher Anthropic-Kommentar darin. Verknüpft u. a. #120478, #120531, #120623, #120703 und #120868; ein älteres Issue (#111743) beschreibt dasselbe Muster seit November. Belegt die Berichte, nicht Ursache, Häufigkeit oder eine offizielle Aussage."
+   "checked": "2027-01-02",
+   "note": "Issue #120099 am 2.1.2027 gelesen: weiter offen, zuletzt aktualisiert 1.1., 19:11 UTC, rund 72 Kommentare von Pro-, Max-, Ultra- und Team-Konten, kein öffentlicher Anthropic-Kommentar darin. Verknüpft u. a. #120478, #120531, #120623, #120703 und #120868; ein älteres Issue (#111743) beschreibt dasselbe Muster seit November. Belegt die Berichte, nicht Ursache, Häufigkeit oder eine offizielle Aussage."
   },
   {
    "id": "status",
@@ -667,8 +667,8 @@
    "url": "https://status.anthropic.com/",
    "publisher": "Anthropic",
    "type": "Offizielle Statusseite",
-   "checked": "2027-01-01",
-   "note": "Am 1.1.2027 alle Dienste betriebsbereit. Für den 31.12. ist eine behobene Störung bei Käufen in der Claude-iOS-App dokumentiert (keine Aussage zu Limits oder Resets)."
+   "checked": "2027-01-02",
+   "note": "Am 2.1.2027 alle Dienste betriebsbereit, keine Störungsmeldung zu Limits oder Resets. Für den 31.12. ist eine behobene Störung bei Käufen in der Claude-iOS-App dokumentiert."
   },
   {
    "id": "press",
@@ -1405,6 +1405,24 @@
   {
    "date": "2027-01-01",
    "summary": "Am 1.1.2027 kein neuer außerplanmäßiger Reset und kein neuer Modellstart in den geprüften Quellen. Der Feiertagsboost läuft unverändert bis 4.1.2027, 01:00 Uhr Berlin, also noch drei Tage; die Fable-Frist für weitere berechtigte Tarife bleibt der 9.3.2027, 08:59 Uhr Berlin. Newsroom, Feiertags-Hilfeseite, Fable-Angebotsseite, Plattform-Notizen und Apps-Changelog unverändert (jüngste Einträge 21./22.12.2026), LimitDigest am 1.1. geprüft ohne neuen Reset, claudereset.org unverändert, ein Tages-Tracker meldet für den 1.1. keinen Reset. Die Statusseite führt für den 31.12. eine behobene Störung bei Käufen in der Claude-iOS-App, ohne Bezug zu Limits oder Resets. Das Issue zu verschwundenen Resets wuchs auf rund 71 Kommentare, weiterhin ohne öffentliche Antwort von Anthropic. ClaudeDevs auf X weiterhin nicht direkt abrufbar.",
+   "checked_sources": [
+    "holiday26",
+    "promo",
+    "help",
+    "news",
+    "platform",
+    "digest",
+    "archive",
+    "issues",
+    "status",
+    "launch56",
+    "apps56",
+    "press"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "summary": "Am 2.1.2027 kein neuer außerplanmäßiger Reset und kein neuer Modellstart in den geprüften Quellen. Der Feiertagsboost läuft unverändert bis 4.1.2027, 01:00 Uhr Berlin, also noch zwei Tage; die Fable-Frist für weitere berechtigte Tarife bleibt der 9.3.2027, 08:59 Uhr Berlin. Newsroom, Feiertags-Hilfeseite, Fable-Angebotsseite, Plattform-Notizen, Apps-Changelog und LimitDigest sind unverändert (Digest-Stand 1.1. ohne neuen Reset), claudereset.org unverändert, ein Tages-Tracker meldet für den 2.1. keinen Reset, die Statusseite keine Störung. Das Issue zu verschwundenen Resets steht bei rund 72 Kommentaren, weiterhin ohne öffentliche Antwort von Anthropic. ClaudeDevs auf X weiterhin nicht direkt abrufbar.",
    "checked_sources": [
     "holiday26",
     "promo",
